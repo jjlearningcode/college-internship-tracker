@@ -1,0 +1,10 @@
+# Database backups
+backups/
+
+#Temporary files
+*.tmp
+
+#Enviorment files and credentials
+.env
+.env.*
+backups/
