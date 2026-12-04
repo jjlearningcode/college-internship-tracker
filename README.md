@@ -50,7 +50,7 @@ The project was developed through eight milestones. Each milestone represents a 
 | Milestone 5 | Implemented the database, seven tables, primary keys, foreign keys, and constraints. | November 14, 2026 |
 | Milestone 6 | Added sample data and developed SQL queries to retrieve, filter, join, and analyze database information. | November 19, 2026 |
 | Milestone 7 | Implemented database views, indexes, security roles, user permissions, and performance documentation. | November 29, 2026 |
-| Milestone 8 | Finalized project documentation, automated setup and reset scripts, repository organization, and reproducible installation testing. | December 3, 2026 |
+| Milestone 8 | Finalized project documentation, automated setup and reset scripts, repository organization, and installation installations for reproducible deployment. | December 3, 2026 |
 
 ## Project Structure
 
